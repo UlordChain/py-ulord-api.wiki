@@ -36,6 +36,14 @@ web接口也是对python接口的一个简单封装。对python接口提供web�
 
 # 项目特点
 
+1、封装ulord平台层http接口。自动处理数据加密等问题，确保接口访问的安全性。
+
+2、资源可以存储在[UDFS](https://github.com/UlordChain/Ulord-platform/blob/master/doc/ulord_paas_zh.md#ulord%E5%88%86%E5%B8%83%E5%BC%8F%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9Fudfs)中。
+
+3、对资源的价格、简介等信息都可存储在[ulord原链](https://github.com/UlordChain/Ulord-platform/blob/master/doc/ulord_paas_zh.md#ulord%E5%8C%BA%E5%9D%97%E9%93%BE)中。
+
+4、提供一些创建数据库、RSA前后端加密等功能。
+
 # 代办事项
 * [x] 添加代办事项
 * [ ] 更新文档
