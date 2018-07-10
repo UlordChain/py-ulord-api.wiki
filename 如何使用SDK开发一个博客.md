@@ -1,6 +1,6 @@
 # 一、开发环境搭建
 ## 1、安装python
-请在python官网下载根据机器选择下载python2.7.14。参考链接[https://www.python.org/downloads/release/python-2714/](https://www.python.org/downloads/release/python-2714/)。x86 64为机器下载地址（[https://www.python.org/ftp/python/2.7.14/python-2.7.14.amd64.msi](https://www.python.org/ftp/python/2.7.14/python-2.7.14.amd64.msi)）
+请在python官网下载根据机器选择下载python2.7.14。参考链接[https://www.python.org/downloads/release/python-2714/](https://www.python.org/downloads/release/python-2714/)。x86 64位机器下载地址（[https://www.python.org/ftp/python/2.7.14/python-2.7.14.amd64.msi](https://www.python.org/ftp/python/2.7.14/python-2.7.14.amd64.msi)）
 请将python目录安装在当前用户拥有可写目录下。windows系统用户建议装在除C盘外的其他盘。
 将python的目录以及脚本目录添加至环境变量中。
 例如：将python安装在E:\Python27
